@@ -4,6 +4,7 @@ import Root from '../Root/Root';
 import Home from '../Pages/Home';
 import Regestration from '../Components/Regestration/Regestration';
 import Login from '../Components/Login/Login';
+import Condition from '../Pages/Condition/Condition';
 
 
 
@@ -23,6 +24,10 @@ import Login from '../Components/Login/Login';
             {
                 path: 'login',
                 Component: Login
+            },
+            {
+                path: 'condition',
+                Component : Condition
             }
         ]
     }
