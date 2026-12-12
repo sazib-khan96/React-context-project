@@ -5,6 +5,9 @@ import Home from '../Pages/Home';
 import Regestration from '../Components/Regestration/Regestration';
 import Login from '../Components/Login/Login';
 import Condition from '../Pages/Condition/Condition';
+import Profile from '../Pages/Profile/Profile';
+import Dashboard from '../Pages/DashBoard/Dashboard';
+import PrivateRoute from '../Components/PrivateRoute/PrivateRoute';
 
 
 
@@ -28,6 +31,18 @@ import Condition from '../Pages/Condition/Condition';
             {
                 path: 'condition',
                 Component : Condition
+            },
+            {
+                path: 'profile',
+                element : <PrivateRoute>
+                    <Profile></Profile>
+                </PrivateRoute>
+            },
+            {
+                path: 'dashboard',
+               element : <PrivateRoute>
+                <Dashboard></Dashboard>
+               </PrivateRoute>
             }
         ]
     }
